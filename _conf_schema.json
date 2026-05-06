@@ -8,7 +8,13 @@
   "api_url": {
     "description": "说说API地址",
     "type": "string",
-    "hint": "例如: https://your-blog.com/api/v1/moments",
+    "hint": "例如: https://your-blog.com",
+    "obvious_hint": true
+  },
+  "allowed_qq": {
+    "description": "允许发送说说的QQ号列表",
+    "type": "list",
+    "hint": "留空则所有人都可以发送",
     "obvious_hint": true
   }
 }
