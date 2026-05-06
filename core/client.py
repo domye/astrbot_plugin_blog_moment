@@ -19,5 +19,5 @@ class MomentClient:
                 if resp.status != 200 and resp.status != 201:
                     logger.error(f"[BlogMoment] 发送说说失败: {resp.status} {body}")
                     raise Exception(f"API错误 {resp.status}: {body}")
-                logger.info(f"[BlogMoment] 说说发送成功")
+                logger.info(f"[BlogMoment] 说说发送成功: {body}")
                 return body
