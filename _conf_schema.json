@@ -1,0 +1,14 @@
+{
+  "moment_secret": {
+    "description": "说说API密钥",
+    "type": "string",
+    "hint": "用于发送说说的密钥",
+    "obvious_hint": true
+  },
+  "api_url": {
+    "description": "说说API地址",
+    "type": "string",
+    "hint": "例如: https://your-blog.com/api/v1/moments",
+    "obvious_hint": true
+  }
+}

@@ -1,0 +1,19 @@
+name: astrbot_plugin_blog_moment
+display_name: 博客说说
+desc: 发送说说到博客
+version: "1.0.0"
+author: domye
+repo: https://github.com/domye/astrbot_plugin_blog_moment
+
+config:
+  moment_secret:
+    type: string
+    title: Moment Secret
+    description: 说说API密钥
+    default: ""
+    secret: true
+  api_url:
+    type: string
+    title: API地址
+    description: 说说API地址
+    default: ""
